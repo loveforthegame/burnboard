@@ -4,7 +4,7 @@ A single-file dashboard for Claude Code token usage. Open it in Chrome, point it
 
 ## Demo
 
-DEMO_VIDEO_URL_PLACEHOLDER
+https://gist.github.com/user-attachments/assets/57507cd9-2c3e-4f67-95b7-1fd61a2ceabf
 
 ## The problem
 
